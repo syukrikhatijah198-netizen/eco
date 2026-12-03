@@ -1,2 +1,0 @@
-# eco
-tung tung sahur
